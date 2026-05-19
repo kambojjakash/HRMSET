@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ExpenseTracker365 by groups]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="GRP-Jobtitle,Department,Location(failed)">
+    <groups>
+      <run>
+        <include name="Jobtitle"/>
+        <include name="Department"/>
+        <include name="Location"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.et.qa.testcases.SettingsPageTest">
+        <methods>
+          <include name="Login_As_Admin_And_Add_Location"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_Department" invocation-numbers="0"/>
+          <include name="Login_As_Admin_And_Delete_Location"/>
+          <include name="Login_As_Admin_And_Add_Bulk_Location"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_Location"/>
+          <include name="Login_As_Admin_And_Add_Bulk_Department"/>
+          <include name="Login_As_Admin_And_Add_Bulk_JobTitle"/>
+          <include name="Login_As_Admin_And_Delete_JobTitle"/>
+          <include name="Login_As_Admin_And_SyncM365_JobTitle"/>
+          <include name="Login_As_Admin_And_Add_Department" invocation-numbers="0"/>
+          <include name="Login_As_Admin_And_Delete_Department" invocation-numbers="0"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_JobTitle"/>
+          <include name="Login_As_Admin_And_SyncM365_Location"/>
+          <include name="Login_As_Admin_And_SyncM365_Department"/>
+          <include name="Login_As_Admin_And_Add_JobTitle"/>
+        </methods>
+      </class> <!-- com.et.qa.testcases.SettingsPageTest -->
+    </classes>
+  </test> <!-- GRP-Jobtitle,Department,Location(failed) -->
+</suite> <!-- Failed suite [ExpenseTracker365 by groups] -->

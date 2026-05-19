@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Default suite]]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)(failed)">
+    <classes>
+      <class name="com.et.qa.testcases.HelpPageTest">
+        <methods>
+          <include name="Login_As_User_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_HR_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_License"/>
+          <include name="Login_As_HRHead_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Setup"/>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_HR_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_HR_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_User_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HR_And_Validate_The_Support_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_Support_Page"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_User_And_Validate_The_Support_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HR_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_User_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_User_And_Validate_The_ReleaseNotes_Page"/>
+        </methods>
+      </class> <!-- com.et.qa.testcases.HelpPageTest -->
+    </classes>
+  </test> <!-- Default test(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Default suite]] -->

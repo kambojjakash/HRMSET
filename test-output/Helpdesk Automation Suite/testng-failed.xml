@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Helpdesk Automation Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="com.hd.qa.listeners.MyListeners"/>
+  </listeners>
+  <test thread-count="5" name="Helpdesk Tests(failed)">
+    <classes>
+      <class name="com.hd.qa.testcases.UnassignedTest">
+        <methods>
+          <include name="Login_As_Supervisor_And_Create_A_Ticket" invocation-numbers="0"/>
+          <include name="Login_As_Admin_And_Create_A_Ticket" invocation-numbers="0"/>
+          <include name="Login_As_User_And_Create_A_Ticket" invocation-numbers="0"/>
+          <include name="Login_As_PowerUser_And_Create_A_Ticket" invocation-numbers="0"/>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_Agent_And_Create_A_Ticket" invocation-numbers="0"/>
+          <include name="Setup"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.UnassignedTest -->
+      <class name="com.hd.qa.testcases.TeamsPageTest">
+        <methods>
+          <include name="Setup"/>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_Admin_And_Delete_A_Ticket_from_Teams_Section"/>
+          <include name="Login_As_Admin_And_Delete_A_Ticket_Using_Moreoptions"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.TeamsPageTest -->
+      <class name="com.hd.qa.testcases.DashboardPageTest">
+        <methods>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_Admin_And_Verify_If_The_SampleData_Message_Is_Displayed"/>
+          <include name="Setup"/>
+          <include name="Login_As_Admin_And_Open_The_Fifth_Chart"/>
+          <include name="Login_As_Supervisor_And_Verify_If_The_SampleData_Message_Is_Displayed"/>
+          <include name="Login_As_Admin_And_Open_The_Fourth_Chart"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.DashboardPageTest -->
+    </classes>
+  </test> <!-- Helpdesk Tests(failed) -->
+</suite> <!-- Failed suite [Helpdesk Automation Suite] -->

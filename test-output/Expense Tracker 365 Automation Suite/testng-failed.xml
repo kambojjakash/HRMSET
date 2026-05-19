@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Expense Tracker 365 Automation Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <listeners>
+    <listener class-name="com.et.qa.listeners.MyListeners"/>
+  </listeners>
+  <test thread-count="5" name="Expense Tracker Tests(failed)" verbose="2">
+    <classes>
+      <class name="com.et.qa.testcases.HelpPageTest">
+        <methods>
+          <include name="Login_As_User_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_HR_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_License"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Setup"/>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_HR_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_HR_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_User_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HR_And_Validate_The_Support_Page"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_User_And_Validate_The_Support_Page"/>
+          <include name="Login_As_Admin_And_Activate_The_Product_With_Wrong_License_Key"/>
+          <include name="Login_As_Admin_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HR_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_Support_Page"/>
+          <include name="Login_As_HRHead_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_FinanceHead_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_User_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_ContactUs_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_FAQ_Page"/>
+          <include name="Login_As_Admin_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_PrivacyPolicy_Page"/>
+          <include name="Login_As_Finance_And_Validate_The_ReleaseNotes_Page"/>
+          <include name="Login_As_Admin_And_Activate_The_Product"/>
+          <include name="Login_As_User_And_Validate_The_ReleaseNotes_Page"/>
+        </methods>
+      </class> <!-- com.et.qa.testcases.HelpPageTest -->
+      <class name="com.et.qa.testcases.AdministrationPageTest">
+        <methods>
+          <include name="Login_As_Admin_And_Add_Workflow_with_Project_and_Location_with_approverName"/>
+          <include name="Login_As_Admin_And_Delete_ExpenseType"/>
+          <include name="Login_As_Admin_And_Add_Workflow_without_project_and_Location_with_UsersManagersManager"/>
+          <include name="Login_As_Admin_And_Add_SeqFlow_With_L1_Count1"/>
+          <include name="Login_As_Admin_And_Edit_Project"/>
+          <include name="Login_As_Admin_And_Add_Mileage_for_Vehicle"/>
+          <include name="Login_As_Admin_And_Add_Workflow_without_Project_and_Location_with_role"/>
+          <include name="Login_As_Admin_And_Edit_ExpenseType"/>
+          <include name="Login_As_Admin_And_Add_Workflow_without_Project_and_Location_with_approverName"/>
+          <include name="Login_As_Admin_And_Add_Workflow_without_Project_and_Location_with_UsersManagers"/>
+          <include name="ClosePanel"/>
+          <include name="Setup"/>
+          <include name="Login_As_Admin_And_Add_ExpenseType" invocation-numbers="0"/>
+          <include name="Login_As_Admin_And_Add_Project"/>
+          <include name="Login_As_Admin_And_Add_Workflow_without_project_and_Location_with_NextLevel_Approver"/>
+          <include name="Login_As_Admin_And_Delete_Project"/>
+        </methods>
+      </class> <!-- com.et.qa.testcases.AdministrationPageTest -->
+      <class name="com.et.qa.testcases.SettingsPageTest">
+        <methods>
+          <include name="Login_As_Admin_And_Delete_A_Custom_Column"/>
+          <include name="Login_As_Admin_And_Hide_Sharepoint_Components"/>
+          <include name="Login_As_Admin_And_Add_A_NumberType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_Add_HRRole"/>
+          <include name="Login_As_Admin_And_DisableAI"/>
+          <include name="Login_As_Admin_And_Delete_JobTitle"/>
+          <include name="Login_As_Admin_And_ChangeTo_SiteTheme"/>
+          <include name="Login_As_Admin_And_SyncM365_Department"/>
+          <include name="Login_As_Admin_And_Change_Language"/>
+          <include name="Login_As_Admin_And_Add_FinanceRole"/>
+          <include name="Login_As_Admin_And_Delete_Location"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_Department"/>
+          <include name="Login_As_Admin_And_ChangeTo_InternationalSeperator"/>
+          <include name="Login_As_Admin_And_Add_A_UserType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_Add_A_MultipleLineType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_ChangeTo_IndianSeperator"/>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_Admin_And_Hide_Customcolumns"/>
+          <include name="Login_As_Admin_And_SyncM365_Location"/>
+          <include name="Login_As_Admin_And_Add_A_SingleLineType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_EnableAI"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_JobTitle"/>
+          <include name="Login_As_Admin_And_ChangeTo_DarkTheme"/>
+          <include name="Login_As_Admin_And_Delete_A_Cost_Center"/>
+          <include name="Login_As_Admin_And_Add_A_NumberType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_Add_FinanceHeadRole"/>
+          <include name="Login_As_Admin_And_SetFutureDays"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_A_Custom_Column"/>
+          <include name="Login_As_Admin_And_Add_JobTitle"/>
+          <include name="Login_As_Admin_And_Add_A_DateType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_Add_Location"/>
+          <include name="Login_As_Admin_And_Change_DateFormat"/>
+          <include name="Login_As_Admin_And_Add_A_DropdownType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_Show_Sharepoint_Components"/>
+          <include name="Login_As_Admin_And_ChangeTo_LightTheme"/>
+          <include name="Login_As_Admin_And_DisableProjectName"/>
+          <include name="Login_As_Admin_And_Add_AdminRole"/>
+          <include name="Login_As_Admin_And_Add_A_ChoiceType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_Add_HRHeadRole"/>
+          <include name="Login_As_Admin_And_Add_A_MultipleLineType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_Change_TrackingNumber"/>
+          <include name="Login_As_Admin_And_Add_A_DropdownType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_Display_Customcolumns"/>
+          <include name="Login_As_Admin_And_EnableProjectName"/>
+          <include name="Login_As_Admin_And_Add_A_DateType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_ChangeTo_NoSeperator"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_Location"/>
+          <include name="Login_As_Admin_And_Add_A_ChoiceType_Custom_Column_For_User_Module"/>
+          <include name="Login_As_Admin_And_SyncM365_JobTitle"/>
+          <include name="Setup"/>
+          <include name="Login_As_Admin_And_Add_Department"/>
+          <include name="Login_As_Admin_And_Change_Currency"/>
+          <include name="Login_As_Admin_And_Delete_Department"/>
+          <include name="Login_As_Admin_And_Add_A_SingleLineType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_Add_A_UserType_Custom_Column_For_Expense_Module"/>
+          <include name="Login_As_Admin_And_Add_And_Edit_A_Cost_Center"/>
+          <include name="Login_As_Admin_And_Add_UserRole"/>
+        </methods>
+      </class> <!-- com.et.qa.testcases.SettingsPageTest -->
+    </classes>
+  </test> <!-- Expense Tracker Tests(failed) -->
+</suite> <!-- Failed suite [Expense Tracker 365 Automation Suite] -->

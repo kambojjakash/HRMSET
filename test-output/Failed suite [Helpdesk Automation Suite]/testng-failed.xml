@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Helpdesk Automation Suite]]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="com.hd.qa.listeners.MyListeners"/>
+  </listeners>
+  <test thread-count="5" name="Helpdesk Tests(failed)(failed)">
+    <classes>
+      <class name="com.hd.qa.testcases.DashboardPageTest">
+        <methods>
+          <include name="Quit_Browser"/>
+          <include name="Setup"/>
+          <include name="Login_As_Admin_And_Open_The_Sixth_Chart"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.DashboardPageTest -->
+      <class name="com.hd.qa.testcases.UnassignedTest">
+        <methods>
+          <include name="Login_As_Agent_And_Create_A_Ticket" invocation-numbers="0"/>
+          <include name="Setup"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.UnassignedTest -->
+      <class name="com.hd.qa.testcases.ReportsPageTest">
+        <methods>
+          <include name="Quit_Browser"/>
+          <include name="Login_As_Admin_And_Open_The_Reports_Page_And_Verify_if_The_Global_SearchedValueOfTitle_Is_Matching"/>
+          <include name="Setup"/>
+          <include name="Login_As_Supervisor_And_Open_The_Reports_Page_And_Verify_if_The_Global_SearchedValue_Is_Matching"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.ReportsPageTest -->
+      <class name="com.hd.qa.testcases.TeamsPageTest">
+        <methods>
+          <include name="Setup"/>
+          <include name="Login_As_Admin_And_Delete_A_Ticket_Using_Moreoptions"/>
+          <include name="Login_As_Admin_And_Delete_A_Ticket_Named_Test_from_Teams_Section"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.TeamsPageTest -->
+      <class name="com.hd.qa.testcases.KbPageTest">
+        <methods>
+          <include name="Login_As_An_Admin_And_Search_and_Verify_The_Element"/>
+          <include name="Setup"/>
+          <include name="Quit_Browser"/>
+        </methods>
+      </class> <!-- com.hd.qa.testcases.KbPageTest -->
+    </classes>
+  </test> <!-- Helpdesk Tests(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Helpdesk Automation Suite]] -->

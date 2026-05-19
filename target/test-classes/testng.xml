@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Expense Tracker 365 Automation Suite" verbose="2">
+  <listeners>
+  	<listener class-name="com.et.qa.listeners.MyListeners" />
+  	
+  </listeners>
+  <test name="Expense Tracker Tests">
+  
+    <classes>
+      
+     <class name="com.et.qa.testcases.HelpPageTest"/>
+     <class name="com.et.qa.testcases.AdministrationPageTest"/>
+     <class name="com.et.qa.testcases.SettingsPageTest"/>
+      
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
